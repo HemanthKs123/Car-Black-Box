@@ -1,0 +1,1 @@
+Developed a car black-box using a PIC micro controller to monitor and log critical events, such as over-speeding, with data stored in external EEPROM. The system supports continuous event logging for post-accident analysis.
